@@ -1,0 +1,26 @@
+<h1>My Clickable Gallery</h1>
+
+
+<h2>Click for Fun,and be Surprised</h2>
+
+<a href="https://egyptmythology.com/the-spiritual-teachings-of-thoth-god-of-wisdom/">
+
+<img src="https://th.bing.com/th/id/OIP.iuuybtCe6cJBw1x2FmzNsQHaHa?w=184&h=184&c=7&r=0&o=5&pid=1.7" alt="Image of Thoth">
+
+</a>
+<p><b>Thoth</b> - Egyptian God of Wisdom. Strengthening my spirit is true freedom.</p>
+
+<a href="https://anuntico.com/en/blog/lifestyle/families-and-housing/create-a-harmonious-home-with-spaces-that-inspire-family-togetherness">
+
+<img src="https://th.bing.com/th/id/OIP.R-L1DbRvWguCpUX6bDCurAHaE8?w=264&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Happy Family">
+
+</a>
+<p><b>Home and Family</b> - Be happy and enjoy family time in comfort.</p>
+
+<a href="https://foundtheworld.com/yosemite-valley-hiking-tips/#google_vignette">
+
+<img src="https://foundtheworld.com/wp-content/uploads/2017/07/Yosemite-valley-324x235.jpg" alt="Spent Time With Nature">
+
+</a> 
+
+<p><b>Yosemite National Park</b> - Great state park where you can center yourself and find peace.</p> 
